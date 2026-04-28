@@ -1,0 +1,26 @@
+# 数据目录（包含敏感配置）
+data/
+.runtime-local/
+skillhub/
+
+# 编译产物
+myclaw
+*.exe
+*.out
+*.dylib
+
+# IDE 和编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Vault 加密文件（如有）
+*.vault
+vault.json

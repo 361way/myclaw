@@ -1,0 +1,11 @@
+{
+  "name": "example-qq-echo",
+  "version": "0.1.0",
+  "type": "plugin",
+  "entry": "echo",
+  "channel": "qq",
+  "capabilities": [
+    "echo",
+    "health-check"
+  ]
+}
